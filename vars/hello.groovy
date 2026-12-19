@@ -1,3 +1,3 @@
 def call(){
-  echo "Hello"
+  echo "Hello CICD Pipeline"
 }
